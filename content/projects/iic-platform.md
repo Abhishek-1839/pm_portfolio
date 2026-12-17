@@ -9,7 +9,3 @@ A platform for running an Institution's Innovation Council cycle: roles, activit
 - Scoring rules are versioned and need a source note to change.
 - Rules that are not yet known are shown as unset instead of guessed.
 - The audit log is hash-chained, so tampering can be detected.
-
-## My role
-
-_TODO: who it is for, what you decided, what you built._

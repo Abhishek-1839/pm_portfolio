@@ -237,7 +237,7 @@
       "icon": "stethoscope",
       "image": null,
       "featured": false,
-      "published": false,
+      "published": true,
       "order": 100
     },
     {
@@ -253,7 +253,7 @@
       "icon": "checklist",
       "image": null,
       "featured": false,
-      "published": false,
+      "published": true,
       "order": 110
     },
     {
@@ -269,7 +269,7 @@
       "icon": "layers",
       "image": null,
       "featured": false,
-      "published": false,
+      "published": true,
       "order": 120
     }
   ],
