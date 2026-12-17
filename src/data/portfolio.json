@@ -1,0 +1,438 @@
+{
+  "site": {
+    "url": "https://your-domain.example",
+    "title": "Abhishek Singh Tomar | Product Manager",
+    "description": "Software engineer moving into product management. Case studies, shipped SaaS and AI products, and cross-functional delivery experience.",
+    "locale": "en_IN"
+  },
+  "profile": {
+    "name": "Abhishek Singh Tomar",
+    "title": "Product Manager",
+    "eyebrow": "Software engineering → Product",
+    "statement": "I start with the user's problem, define what success looks like, and work with engineering to ship it.",
+    "intro": "2.5+ years building SaaS, commerce and AI-powered applications, now moving into product management with formal training in product strategy, discovery and growth.",
+    "email": "abhishektomarsingh7@gmail.com",
+    "photo": { "src": "/images/abhishek-singh-tomar.jpg", "alt": "Portrait of Abhishek Singh Tomar" },
+    "links": [
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/abhishek-singh-tomar1", "icon": "linkedin" },
+      { "label": "GitHub", "url": "https://github.com/Abhishek-1839", "icon": "github" }
+    ],
+    "primaryCta": { "label": "See my product work", "href": "/#projects" },
+    "secondaryCta": { "label": "Get in touch", "href": "/#contact" },
+    "highlights": [
+      { "value": "0 → 1", "label": "SaaS and rental-commerce features delivered at Cumma" },
+      { "value": "80%", "label": "faster page loads after fixing UX and engineering bottlenecks" },
+      { "value": "95%", "label": "checkout success on a platform with 3,000 monthly visitors" },
+      { "value": "7 days → 2 hrs", "label": "manual review time per cycle with AI-powered reporting" }
+    ],
+    "strengths": [
+      {
+        "title": "Discovery and strategy",
+        "text": "Problem discovery, Jobs-to-be-Done, market sizing, PRDs and RICE / MoSCoW prioritisation.",
+        "icon": "compass",
+        "order": 1
+      },
+      {
+        "title": "Cross-functional delivery",
+        "text": "Turning business needs into scopes and delivery plans. Coordinated a 10-engineer team.",
+        "icon": "users",
+        "order": 2
+      },
+      {
+        "title": "Technical depth",
+        "text": "System design, APIs, cloud, LLMs and RAG, so trade-offs get discussed with engineers in their terms.",
+        "icon": "workflow",
+        "order": 3
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "health-insurance-confidence",
+      "title": "Confident first-time health insurance purchase",
+      "period": "",
+      "category": "Case study",
+      "status": "Clickable prototype",
+      "summary": "First-time buyers stall because a quote shows the price, not whether the plan will pay when it matters. A clearer quote summary and a grounded AI explainer address that.",
+      "details": "health-insurance.md",
+      "metric": { "value": "12% → 26%", "label": "target: confirmed purchases within 14 days" },
+      "skills": ["Problem Discovery", "JTBD", "Metrics Definition", "AI Product Design", "Prototyping"],
+      "links": [
+        { "label": "Open prototype", "url": "https://pixel-perfect-playback-9971.lovable.app/" },
+        { "label": "Case study deck", "url": "" }
+      ],
+      "icon": "shield",
+      "image": null,
+      "featured": true,
+      "published": true,
+      "order": 10
+    },
+    {
+      "slug": "workradar",
+      "title": "WorkRadar: work prioritisation dashboard",
+      "period": "2026",
+      "category": "AI product",
+      "status": "Working local demo on seeded data",
+      "summary": "One place for a manager to see today's top work, what changed, what needs attention and who is blocked, without checking Slack, Jira, GitHub and email separately.",
+      "details": "workradar.md",
+      "metric": { "value": "66", "label": "automated tests on ranking, actions and AI fallback" },
+      "skills": ["PRD", "Phased Delivery", "OpenAI API", "Claude Code", "Acceptance Criteria"],
+      "links": [{ "label": "View code on GitHub", "url": "https://github.com/Abhishek-1839/WorkRadar" }],
+      "icon": "radar",
+      "image": null,
+      "featured": true,
+      "published": true,
+      "order": 70
+    },
+    {
+      "slug": "uber-last-50-metres",
+      "title": "Re-engineering the last 50 metres of an Uber pickup",
+      "period": "",
+      "category": "Case study",
+      "status": "Course assignment, discovery brief",
+      "summary": "Why riders and drivers still fail to meet in crowded places, even after a decade of pickup features, and a research plan built to find out before anything is built.",
+      "details": "uber-last-50-metres.md",
+      "metric": { "value": "18 interviews", "label": "by phone call, directional, behind a five-hypothesis tree and a six-week research plan" },
+      "skills": ["User Interviews", "Hypothesis Trees", "Opportunity Sizing", "Experiment Design", "Guardrail Metrics"],
+      "links": [
+        { "label": "View deck", "url": "/decks/uber-last-50-metres-deck.pdf" },
+        { "label": "Read full brief", "url": "/decks/uber-last-50-metres-brief.pdf" }
+      ],
+      "icon": "route",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 60
+    },
+    {
+      "slug": "airbnb-india-plg",
+      "title": "Product-led growth strategy for Airbnb in India",
+      "period": "Sep 2026",
+      "category": "Case study",
+      "status": "Course assignment",
+      "summary": "A plan to take Airbnb from a stay marketplace to an end-to-end trip platform in India, with growth loops, cheap MVP tests and a revenue model built on the whole trip.",
+      "details": "airbnb-india-plg.md",
+      "metric": { "value": "4 loops · 4 MVPs", "label": "each MVP with hypotheses, metrics and guardrails" },
+      "skills": ["Product-Led Growth", "Growth Loops", "North Star Metrics", "MVP Definition", "Monetisation"],
+      "links": [
+        { "label": "View deck", "url": "/decks/airbnb-india-plg-deck.pdf" },
+        { "label": "Read full strategy", "url": "/decks/airbnb-india-plg-strategy.pdf" }
+      ],
+      "icon": "route",
+      "image": null,
+      "featured": true,
+      "published": true,
+      "order": 40
+    },
+    {
+      "slug": "zomato-growth-retention",
+      "title": "Funnel and retention strategy for Zomato",
+      "period": "Sep 2026",
+      "category": "Case study",
+      "status": "Course assignment",
+      "summary": "Where Zomato's food-delivery funnel leaks in Tier-1 cities, which user groups stop ordering, and how to measure each fix against one North Star.",
+      "details": "zomato-growth-retention.md",
+      "metric": { "value": "10 solutions", "label": "each with a metric ladder up to weekly ordering users" },
+      "skills": ["Funnel Analysis", "Cohort Analysis", "North Star Metrics", "Metric Ladders", "Prioritisation"],
+      "links": [
+        { "label": "View deck", "url": "/decks/zomato-growth-retention-deck.pdf" },
+        { "label": "Read full document", "url": "/decks/zomato-growth-retention-strategy.pdf" }
+      ],
+      "icon": "funnel",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 30
+    },
+    {
+      "slug": "learning-recommendation-system",
+      "title": "Personalised learning recommendation system",
+      "period": "Oct 2026",
+      "category": "Case study",
+      "status": "Course assignment, design only",
+      "summary": "A two-phase plan for recommending courses to learners, with tools for instructors and admins, built around targets for engagement, completion and satisfaction.",
+      "details": "learning-recommendation-system.md",
+      "metric": { "value": "+25% · +30% · +20%", "label": "targets: engagement, completion, satisfaction" },
+      "skills": ["Recommendation Systems", "System Design", "Trade-off Analysis", "Phased Roadmap", "Data Privacy"],
+      "links": [{ "label": "Read strategy document", "url": "/decks/learning-recommendation-strategy.pdf" }],
+      "icon": "brain",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 50
+    },
+    {
+      "slug": "zepto-aov",
+      "title": "Increasing average order value at Zepto",
+      "period": "",
+      "category": "Case study",
+      "status": "Group assignment",
+      "summary": "Why Zepto shoppers stop at small, urgent baskets, based on a 12-person survey and public research, and five ways to grow basket size, ranked with RICE.",
+      "details": "zepto-aov.md",
+      "metric": { "value": "92%", "label": "topped up a cart to reach free delivery (12-person survey)" },
+      "skills": ["User Research", "Segmentation", "Problem Framing", "RICE Prioritisation", "Experiment Design"],
+      "links": [
+        { "label": "View deck", "url": "/decks/zepto-aov-deck.pdf" },
+        { "label": "Read full report", "url": "/decks/zepto-aov-report.pdf" }
+      ],
+      "icon": "chart",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 20
+    },
+    {
+      "slug": "prd-system-prompt",
+      "title": "A system prompt that writes PRDs, and the PRD it produced",
+      "period": "Oct 2026",
+      "category": "AI product",
+      "status": "Prompt design exercise",
+      "summary": "A reusable prompt that makes an LLM work as a principal PM, with a fixed PRD structure, guardrails against invented numbers and a quality gate, tested by writing a full PRD.",
+      "details": "prd-system-prompt.md",
+      "metric": { "value": "19 sections", "label": "required PRD structure, with a quality gate before delivery" },
+      "skills": ["Prompt Engineering", "PRD Writing", "Guardrail Design", "Experiment Design", "Quality Gates"],
+      "links": [
+        { "label": "Read the system prompt", "url": "/decks/prd-system-prompt.pdf" },
+        { "label": "Read the generated PRD", "url": "/decks/vitafit-momentum-prd.pdf" }
+      ],
+      "icon": "document",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 80
+    },
+    {
+      "slug": "neofit-gym",
+      "title": "Neofit Gym: a website built with reusable AI tooling",
+      "period": "Oct 2026",
+      "category": "AI-assisted build",
+      "status": "Course assignment, front end only",
+      "summary": "A front end for a real gym in Seoni, built with Claude Code around a traceable design system, validated content, a compliance subagent and a custom skill.",
+      "details": "neofit-gym.md",
+      "metric": { "value": "6.52 → 1.08 MB", "label": "image weight after the custom optimisation skill" },
+      "skills": ["Claude Code", "Planning Mode", "Design Systems", "Subagents", "Custom Skills"],
+      "links": [
+        { "label": "Read submission", "url": "/decks/neofit-gym-submission.pdf" },
+        { "label": "View code on GitHub", "url": "https://github.com/Abhishek-1839/Neofit-gym" }
+      ],
+      "icon": "code",
+      "image": null,
+      "featured": false,
+      "published": true,
+      "order": 90
+    },
+    {
+      "slug": "clinic-ai",
+      "title": "Clinic AI: front-desk assistant",
+      "period": "2026",
+      "category": "AI product",
+      "status": "Demo with synthetic data",
+      "summary": "Patients book, reschedule and ask questions in chat; clinic staff confirm requests from one dashboard. The AI handles admin only, never medical advice.",
+      "details": "clinic-ai.md",
+      "skills": ["AI Product Design", "Safety Guardrails", "Next.js", "Supabase"],
+      "links": [
+        { "label": "Open demo", "url": "https://clicnic-ai.vercel.app" },
+        { "label": "View code on GitHub", "url": "https://github.com/Abhishek-1839/Clicnic-ai" }
+      ],
+      "icon": "stethoscope",
+      "image": null,
+      "featured": false,
+      "published": false,
+      "order": 100
+    },
+    {
+      "slug": "approvals-assistant",
+      "title": "Approvals assistant dashboard",
+      "period": "2026",
+      "category": "AI product",
+      "status": "Prototype",
+      "summary": "An assistant widget on an approvals queue that summarises, answers questions and helps reviewers act, with a deterministic fallback when the model fails.",
+      "details": "approvals-assistant.md",
+      "skills": ["AI UX", "Prompt Engineering", "RAG", "Next.js"],
+      "links": [{ "label": "View code on GitHub", "url": "https://github.com/Abhishek-1839/Omnieye_assignment" }],
+      "icon": "checklist",
+      "image": null,
+      "featured": false,
+      "published": false,
+      "order": 110
+    },
+    {
+      "slug": "iic-performance-platform",
+      "title": "IIC performance platform",
+      "period": "2026",
+      "category": "Platform",
+      "status": "Phased build",
+      "summary": "A platform for an institution to run its Institution's Innovation Council cycle: roles, activity board, evidence, attendance and reminders, with rules kept versioned and auditable.",
+      "details": "iic-platform.md",
+      "skills": ["Phased Delivery", "Rules Modelling", "FastAPI", "MySQL"],
+      "links": [{ "label": "View code on GitHub", "url": "https://github.com/Abhishek-1839/iic_platform" }],
+      "icon": "layers",
+      "image": null,
+      "featured": false,
+      "published": false,
+      "order": 120
+    }
+  ],
+  "experience": [
+    {
+      "id": "cumma",
+      "title": "Software Engineer",
+      "company": "Cumma (Idamumai Technologies Pvt Ltd)",
+      "location": "Coimbatore, India",
+      "period": "May 2025 – Oct 2026",
+      "summary": "Took SaaS and rental-commerce features from business requirement to release, coordinating a 10-engineer cross-functional team.",
+      "details": [
+        "Led end-to-end 0 → 1 delivery of SaaS and rental-commerce features, translating business requirements into workflows, feature scopes and delivery plans.",
+        "Identified UX and engineering bottlenecks and drove backend modularisation and database optimisation: bug-fix time fell from **5 days to 4 hours**, API delivery from **4 hours to 30 minutes**, and page load time by **80%**.",
+        "Improved customer-facing CAD and payment workflows with background processing and third-party integrations: **70% fewer failed jobs** at 200 peak concurrent users and **95% checkout success** across 3,000 monthly visitors.",
+        "Spotted the opportunity to automate report generation and evaluation and contributed to an OpenAI-powered workflow that cut manual review from **7 days to 2 hours** per cycle.",
+        "Led process and infrastructure improvements (code review standards, Git workflows, CI/CD): **73% faster** build-to-deploy and deployment downtime down from 20–30 minutes to 4."
+      ],
+      "skills": ["0 → 1 Delivery", "Requirements", "Cross-functional Leadership", "OpenAI API", "CI/CD"],
+      "links": [],
+      "icon": "rocket",
+      "order": 1
+    },
+    {
+      "id": "american-chase",
+      "title": "Bench Sales Associate",
+      "titleNote": "Official title. The work was hands-on software engineering and technical consulting.",
+      "company": "American Chase LLP",
+      "location": "Indore, India",
+      "period": "Dec 2024 – Apr 2025",
+      "summary": "Worked with consultants and client stakeholders to turn business requirements into workflows and prototypes across 8 client SaaS projects.",
+      "details": [
+        "Translated client requirements into functional workflows, API integrations and solution prototypes, improving requirement clarity and implementation alignment.",
+        "Led technical execution across **8 client SaaS projects** with reusable React components and Node.js API patterns.",
+        "Drove Next.js adoption and standardised CI/CD across **4 client projects**, replacing manual deployments with repeatable releases.",
+        "Coordinated third-party integrations, aligning API dependencies, authentication and error handling.",
+        "Guided engineering practice through technical reviews, reusable patterns and AI-assisted development."
+      ],
+      "skills": ["Stakeholder Management", "Solution Prototyping", "React", "Node.js", "Next.js"],
+      "links": [],
+      "icon": "handshake",
+      "order": 2
+    },
+    {
+      "id": "railworld",
+      "title": "Software Developer",
+      "company": "RailWorld India Pvt Ltd",
+      "location": "Indore, India",
+      "period": "Mar 2024 – Nov 2024",
+      "summary": "Built production interfaces across 8 product modules and fixed user-facing issues at their root.",
+      "details": [
+        "Delivered responsive production interfaces in React and Vue, integrating REST APIs across **8 product modules**.",
+        "Built reusable UI components to keep product workflows consistent.",
+        "Resolved user-facing issues through debugging and root-cause analysis."
+      ],
+      "skills": ["React", "Vue", "REST APIs", "Root-cause Analysis"],
+      "links": [],
+      "icon": "code",
+      "order": 3
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Product strategy",
+      "order": 1,
+      "skills": [
+        { "name": "Product Strategy", "icon": "compass", "order": 1 },
+        { "name": "Market Positioning", "icon": "target", "order": 2 },
+        { "name": "Competitive Analysis", "order": 3 },
+        { "name": "Go-to-Market Strategy", "icon": "rocket", "order": 4 },
+        { "name": "Product Lifecycle Management", "icon": "refresh", "order": 5 }
+      ]
+    },
+    {
+      "title": "Discovery and research",
+      "order": 2,
+      "skills": [
+        { "name": "Problem Discovery", "icon": "search", "order": 1 },
+        { "name": "User Research", "icon": "users", "order": 2 },
+        { "name": "Jobs-to-be-Done", "order": 3 },
+        { "name": "Pain Point Analysis", "order": 4 },
+        { "name": "User Personas", "icon": "persona", "order": 5 },
+        { "name": "Market Research", "order": 6 },
+        { "name": "TAM / SAM / SOM", "icon": "pie", "order": 7 }
+      ]
+    },
+    {
+      "title": "Execution and prioritisation",
+      "order": 3,
+      "skills": [
+        { "name": "PRDs", "icon": "document", "order": 1 },
+        { "name": "BRDs", "icon": "document", "order": 2 },
+        { "name": "User Stories", "order": 3 },
+        { "name": "MVP Definition", "order": 4 },
+        { "name": "RICE", "icon": "ranking", "order": 5 },
+        { "name": "MoSCoW", "icon": "ranking", "order": 6 },
+        { "name": "Kano", "order": 7 },
+        { "name": "Acceptance Criteria", "icon": "checklist", "order": 8 },
+        { "name": "Agile / Scrum", "icon": "refresh", "order": 9 },
+        { "name": "Stakeholder Management", "icon": "handshake", "order": 10 }
+      ]
+    },
+    {
+      "title": "Analytics and growth",
+      "order": 4,
+      "skills": [
+        { "name": "KPIs", "icon": "gauge", "order": 1 },
+        { "name": "North Star Metrics", "icon": "star", "order": 2 },
+        { "name": "OKRs", "icon": "target", "order": 3 },
+        { "name": "Funnel Analysis", "icon": "funnel", "order": 4 },
+        { "name": "Cohort Analysis", "icon": "chart", "order": 5 },
+        { "name": "A/B Testing", "icon": "split", "order": 6 },
+        { "name": "AARRR", "order": 7 },
+        { "name": "User Engagement", "order": 8 },
+        { "name": "Activation and Retention", "order": 9 }
+      ]
+    },
+    {
+      "title": "UX and technical collaboration",
+      "order": 5,
+      "skills": [
+        { "name": "User Journey Mapping", "icon": "route", "order": 1 },
+        { "name": "Wireframing", "icon": "wireframe", "order": 2 },
+        { "name": "Prototyping", "order": 3 },
+        { "name": "Cross-functional Leadership", "icon": "users", "order": 4 },
+        { "name": "API Integrations", "icon": "plug", "order": 5 },
+        { "name": "System Design", "icon": "workflow", "order": 6 }
+      ]
+    },
+    {
+      "title": "AI product and tools",
+      "order": 6,
+      "skills": [
+        { "name": "Prompt Engineering", "icon": "prompt", "order": 1 },
+        { "name": "AI Prototyping", "icon": "sparkles", "order": 2 },
+        { "name": "AI Automation", "icon": "bot", "order": 3 },
+        { "name": "AI Integration", "icon": "plug", "order": 4 },
+        { "name": "Generative AI", "icon": "sparkles", "order": 5 },
+        { "name": "LLMs", "icon": "brain", "order": 6 },
+        { "name": "RAG", "icon": "database", "order": 7 },
+        { "name": "AI-powered Workflows", "icon": "workflow", "order": 8 },
+        { "name": "Figma", "icon": "figma", "order": 9 },
+        { "name": "Jira", "icon": "jira", "order": 10 },
+        { "name": "Claude Code", "icon": "claude", "order": 11 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Engineering, Electrical",
+      "institution": "Vikram University, School of Engineering and Technology",
+      "period": "Jul 2018 – Jul 2022",
+      "url": "",
+      "order": 1
+    }
+  ],
+  "certifications": [
+    {
+      "title": "AI-First Product Management",
+      "institution": "Airtribe",
+      "period": "",
+      "url": "https://www.airtribe.live/product-management/certificate/4JOCQCHLK3GU",
+      "order": 1
+    }
+  ]
+}
